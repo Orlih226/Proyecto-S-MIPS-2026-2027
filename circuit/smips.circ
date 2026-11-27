@@ -9735,11 +9735,15 @@
       <a name="inputs" val="3"/>
       <a name="size" val="30"/>
     </comp>
+    <comp lib="1" loc="(3620,130)" name="NOT Gate"/>
     <comp lib="1" loc="(3630,200)" name="OR Gate">
       <a name="size" val="30"/>
     </comp>
     <comp lib="1" loc="(3630,60)" name="OR Gate">
       <a name="inputs" val="3"/>
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(3650,140)" name="AND Gate">
       <a name="size" val="30"/>
     </comp>
     <comp lib="1" loc="(3890,260)" name="NOT Gate"/>
@@ -10852,7 +10856,10 @@
     <wire from="(3490,250)" to="(3500,250)"/>
     <wire from="(3500,220)" to="(3500,240)"/>
     <wire from="(3500,250)" to="(3500,260)"/>
-    <wire from="(3510,60)" to="(3540,60)"/>
+    <wire from="(3510,60)" to="(3520,60)"/>
+    <wire from="(3520,130)" to="(3590,130)"/>
+    <wire from="(3520,60)" to="(3520,130)"/>
+    <wire from="(3520,60)" to="(3540,60)"/>
     <wire from="(3530,250)" to="(3550,250)"/>
     <wire from="(3540,220)" to="(3540,230)"/>
     <wire from="(3540,230)" to="(3550,230)"/>
@@ -10869,9 +10876,13 @@
     <wire from="(360,190)" to="(380,190)"/>
     <wire from="(360,270)" to="(360,290)"/>
     <wire from="(360,290)" to="(380,290)"/>
+    <wire from="(3600,150)" to="(3600,170)"/>
+    <wire from="(3600,150)" to="(3620,150)"/>
+    <wire from="(3600,170)" to="(3650,170)"/>
     <wire from="(3630,200)" to="(3650,200)"/>
     <wire from="(3630,60)" to="(3650,60)"/>
-    <wire from="(3650,70)" to="(3650,200)"/>
+    <wire from="(3650,170)" to="(3650,200)"/>
+    <wire from="(3650,70)" to="(3650,140)"/>
     <wire from="(3760,30)" to="(3760,310)"/>
     <wire from="(3760,310)" to="(3760,460)"/>
     <wire from="(3760,460)" to="(3760,570)"/>
